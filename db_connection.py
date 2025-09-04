@@ -1,13 +1,12 @@
-# db_connection.py
 from pymongo import MongoClient
 
 # =========================
-# YOUR CONNECTION STRING
+# YOUR NEW CONNECTION STRING
 # =========================
-MONGO_URI = "mongodb+srv://22h41a4506lavanya:Lavanya06@cluster0.qyij1wx.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+MONGO_URI = "mongodb+srv://22h41a4506lavanya:Lavanya06@cluster0.wl5aaqo.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
 
-# Database name (project name)
-MONGO_DB = "Telecom-Data-Plan-Recommendation-System"
+# ✅ Use a shorter, valid DB name
+MONGO_DB = "telecom_plan_db"
 
 # =========================
 # INIT CONNECTION
@@ -22,6 +21,7 @@ def get_db():
     except Exception as e:
         print("❌ MongoDB connection failed:", e)
         return None
+
 
 # =========================
 # SAMPLE USAGE
